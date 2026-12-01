@@ -1,22 +1,22 @@
-# SIGNAL model accuracy (data through 2026-11-29, 219 games scored walk-forward)
+# SIGNAL model accuracy (data through 2026-11-30, 226 games scored walk-forward)
 
 | Method | Total miss | Margin miss | Team pts miss | Winner % |
 |---|---|---|---|---|
-| SIGNAL model | 14.95 | 11.44 | 9.59 | 66.2 |
-| Book closing line | 14.2 | 10.8 | 9.11 | 68.0 |
-| League average | 15.54 | 12.77 | 10.18 | - |
-| Old own-median line | 16.52 | 12.81 | 10.51 | - |
+| SIGNAL model | 14.92 | 11.41 | 9.56 | 66.4 |
+| Book closing line | 14.13 | 10.74 | 9.05 | 68.6 |
+| League average | 15.45 | 12.71 | 10.12 | - |
+| Old own-median line | 16.46 | 12.82 | 10.48 | - |
 
-SIGNAL vs the book when they disagree by 3+: totals 45-58, spreads 53-56.
+SIGNAL vs the book when they disagree by 3+: totals 46-61, spreads 53-58.
 
 ## Situations that move player output (% vs own average)
-- **b2b**: scoring +5.9% (n=363), rebounding +3.2% (n=285), assists -2.0% (n=148), minutes +4.1% (n=363)
-- **three_in_four**: scoring +2.2% (n=563), rebounding +3.4% (n=453), assists +0.8% (n=228), minutes +2.6% (n=563)
-- **to_bench**: scoring +1.8% (n=60), rebounding +14.2% (n=47), minutes -4.1% (n=60)
-- **big_dog**: scoring +3.5% (n=218), rebounding +1.6% (n=194), minutes +2.6% (n=218), assists -2.4% (n=93)
-- **teammate_out**: scoring +11.4% (n=811), rebounding +5.5% (n=619), assists +12.0% (n=279), minutes +8.0% (n=811)
-- **new_starter**: scoring +12.3% (n=134), rebounding +17.2% (n=95), minutes +13.6% (n=134)
-- **big_fav**: scoring +6.6% (n=230), rebounding +4.5% (n=207), assists +2.5% (n=136), minutes +1.7% (n=230)
+- **b2b**: scoring +7.1% (n=396), rebounding +4.1% (n=313), assists -0.6% (n=158), minutes +4.5% (n=396)
+- **three_in_four**: scoring +3.2% (n=596), rebounding +4.2% (n=481), assists +1.9% (n=238), minutes +3.0% (n=596)
+- **to_bench**: scoring +2.5% (n=64), rebounding +12.9% (n=50), minutes -3.9% (n=64)
+- **big_dog**: scoring +3.5% (n=227), rebounding +2.8% (n=201), minutes +2.8% (n=227), assists +0.1% (n=97)
+- **teammate_out**: scoring +12.2% (n=857), rebounding +6.7% (n=657), assists +13.0% (n=293), minutes +8.3% (n=857)
+- **new_starter**: scoring +11.1% (n=139), rebounding +15.6% (n=98), minutes +13.8% (n=139)
+- **big_fav**: scoring +7.7% (n=239), rebounding +6.2% (n=216), assists +3.9% (n=141), minutes +2.4% (n=239)
 
 ## Matchup signals that tested real
 - PTS: pts, pace, pitp, fta
