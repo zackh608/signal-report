@@ -1,6 +1,6 @@
 # SIGNAL NBA Tracker
 
-Generated: `2026-12-03T12:38:26+00:00` | games through `2026-12-02` | 30 teams | 358 players with 3+ eligible games
+Generated: `2026-12-03T20:18:36+00:00` | games through `2026-12-02` | 30 teams | 358 players with 3+ eligible games
 
 Hit rates use games with 15+ minutes. Line source `signal-median` = median of the last 20 eligible games (the player's season baseline; no posted line captured); book lines come from data/nba/lines/*.csv.
 
